@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vladimir\\source\\repos\\Taimer-4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2E25309-BE64-470A-9999-85C69D79A2BC}|Taimer-4\\Taimer-4.vcxproj|C:\\Users\\vladimir\\source\\repos\\Taimer-4\\Taimer-4\\Taimer-4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C2E25309-BE64-470A-9999-85C69D79A2BC}|Taimer-4\\Taimer-4.vcxproj|solutionrelative:Taimer-4\\Taimer-4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Taimer-4.cpp",
+              "DocumentMoniker": "C:\\Users\\vladimir\\source\\repos\\Taimer-4\\Taimer-4\\Taimer-4.cpp",
+              "RelativeDocumentMoniker": "Taimer-4\\Taimer-4.cpp",
+              "ToolTip": "C:\\Users\\vladimir\\source\\repos\\Taimer-4\\Taimer-4\\Taimer-4.cpp*",
+              "RelativeToolTip": "Taimer-4\\Taimer-4.cpp*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-20T06:44:33.985Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
